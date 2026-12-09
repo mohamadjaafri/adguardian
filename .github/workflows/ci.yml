@@ -1,0 +1,38 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  rust:
+    name: Rust core (fmt, clippy, test)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+      - name: Format check
+        run: cargo fmt --check --manifest-path core/engine/Cargo.toml
+      - name: Clippy
+        run: cargo clippy --manifest-path core/engine/Cargo.toml -- -D warnings
+      - name: Tests
+        run: cargo test --manifest-path core/engine/Cargo.toml
+
+  # iOS build: runs only when an Xcode project exists. Until then this
+  # job is intentionally skipped (no .xcodeproj in the repo yet).
+  ios:
+    name: iOS build
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check for Xcode project
+        run: |
+          if ls apps/ios/*.xcodeproj >/dev/null 2>&1; then
+            echo "Xcode project found — build step to be added."
+          else
+            echo "No Xcode project yet — skipping iOS build."
+          fi
