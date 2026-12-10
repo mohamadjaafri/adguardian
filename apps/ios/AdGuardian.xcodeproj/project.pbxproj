@@ -11,6 +11,7 @@
 		9C3D4E5F6A7B829304152637 /* blocklist.txt in Resources */ = {isa = PBXBuildFile; fileRef = 5F6E7D8C9B0A112233445566 /* blocklist.txt */; };
 		AD4E5F6A7B8C930415263748 /* allowlist.txt in Resources */ = {isa = PBXBuildFile; fileRef = 6A7B8C9D0E1F223344556677 /* allowlist.txt */; };
 		B8E0A961B2B51295FC0A05F7 /* PacketTunnelProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BB6F7FAAE35F63FD00F670B /* PacketTunnelProvider.swift */; };
+		A1B2C3D4E5F60718293A4B5D /* AdGuardianCore.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F60718293A4B5C /* AdGuardianCore.xcframework */; };
 		A9B0B0256B7DAF224860E901 /* AdGuardianNetworkExtension.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 57C0E4BA393EF2E92547ADC0 /* AdGuardianNetworkExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		21FB0E4913483F2661E2E337 /* PBXContainerItemProxy */ = {isa = PBXContainerItemProxy; containerPortal = 5CD759D4193846E4910FD9BB /* Project object */; proxyType = 1; remoteGlobalIDString = 43756597F3CBA784E337CF3E; remoteInfo = AdGuardianNetworkExtension; };
 		88C1E168DBC20335F35569D0 /* Embed App Extensions */ = {isa = PBXCopyFilesBuildPhase; buildActionMask = 2147483647; dstPath = ""; dstSubfolderSpec = 13; files = (
@@ -28,14 +29,17 @@
 		6A7B8C9D0E1F223344556677 /* allowlist.txt */ = {isa = PBXFileReference; lastKnownFileType = text; name = allowlist.txt; path = ../../filters/allowlist/allowlist.txt; sourceTree = "<group>"; };
 		D3B7790E653D744866093745 /* AdGuardian.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AdGuardian.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		57C0E4BA393EF2E92547ADC0 /* AdGuardianNetworkExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = AdGuardianNetworkExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		A1B2C3D4E5F60718293A4B5C /* AdGuardianCore.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = AdGuardianCore.xcframework; path = ../../AdGuardianCore.xcframework; sourceTree = "<group>"; };
 		A9914FF788F10C1616785B95 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (
 		); runOnlyForDeploymentPostprocessing = 0; };
 		C6554ACE8272FEABA94D4E83 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (
+			A1B2C3D4E5F60718293A4B5D /* AdGuardianCore.xcframework in Frameworks */,
 		); runOnlyForDeploymentPostprocessing = 0; };
 		5C999E731352905727541C3C /*  */ = {isa = PBXGroup; children = (
 			D4BAA6CF3F4204D0B19A1276 /* AdGuardian */,
 			943C0A8C1D82C4663BD3938B /* NetworkExtension */,
 			6D159F361021D92BC3E10E55 /* Products */,
+			A1B2C3D4E5F60718293A4B5C /* AdGuardianCore.xcframework */,
 		); sourceTree = "<group>"; };
 		6D159F361021D92BC3E10E55 /* Products */ = {isa = PBXGroup; children = (
 			D3B7790E653D744866093745 /* AdGuardian.app */,
@@ -250,6 +254,7 @@
 			INFOPLIST_FILE = NetworkExtension/Info.plist;
 			IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 			LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@executable_path/../../Frameworks", );
+			FRAMEWORK_SEARCH_PATHS = ("$(inherited)", "$(PROJECT_DIR)/../..", );
 			MARKETING_VERSION = 0.1.0;
 			PRODUCT_BUNDLE_IDENTIFIER = com.mohamadjaafri.adguardian.network-extension;
 			PRODUCT_NAME = "$(TARGET_NAME)";
@@ -269,6 +274,7 @@
 			INFOPLIST_FILE = NetworkExtension/Info.plist;
 			IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 			LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@executable_path/../../Frameworks", );
+			FRAMEWORK_SEARCH_PATHS = ("$(inherited)", "$(PROJECT_DIR)/../..", );
 			MARKETING_VERSION = 0.1.0;
 			PRODUCT_BUNDLE_IDENTIFIER = com.mohamadjaafri.adguardian.network-extension;
 			PRODUCT_NAME = "$(TARGET_NAME)";
