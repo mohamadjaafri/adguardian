@@ -1,1 +1,34 @@
-IyBBZEd1YXJkaWFuIGlPUyBhcHAKClN0YXR1czogKipza2VsZXRvbiBvbmx5ICh2MC4xIHNjYWZmb2xkaW5nKSoqLiBOb3RoaW5nIGhlcmUgZmlsdGVycyB5ZXQuCgojIyBXaGF0IGV4aXN0cwoKLSBgQWRHdWFyZGlhbi9gIOKAlCBTd2lmdFVJIGFwcDogZGFzaGJvYXJkIHdpdGggYSBwcm90ZWN0aW9uIHRvZ2dsZSwKICBzdGF0aXN0aWNzIHBsYWNlaG9sZGVycyBhbmQgYW4gYWxsb3dsaXN0IHBsYWNlaG9sZGVyLgotIGBOZXR3b3JrRXh0ZW5zaW9uL2Ag4oCUIGBORUROU1Byb3h5UHJvdmlkZXJgIHNrZWxldG9uLiBgc3RhcnRQcm94eWAKICBjdXJyZW50bHkgZmFpbHMgb24gcHVycG9zZSByYXRoZXIgdGhhbiBwcmV0ZW5kaW5nIHRvIHByb3RlY3QuCgojIyBXaGF0IGlzIG1pc3NpbmcgKGJlZm9yZSB0aGlzIGRvZXMgYW55dGhpbmcgcmVhbCkKCjEuIEFuIFhjb2RlIHByb2plY3QgKGAueGNvZGVwcm9qYCkg4oCUIHRoaXMgc2NhZmZvbGQgaGFzIFN3aWZ0IHNvdXJjZXMKICAgYW5kIGBJbmZvLnBsaXN0YCBmaWxlcyBvbmx5LiBDcmVhdGUgaXQgb24gbWFjT1Mgd2l0aCBYY29kZS4KMi4gVGhlIE5ldHdvcmsgRXh0ZW5zaW9uIGVudGl0bGVtZW50IGFuZCBhIHBhaWQgQXBwbGUgRGV2ZWxvcGVyCiAgIGFjY291bnQgKE5ldHdvcmsgRXh0ZW5zaW9ucyBuZWVkIGVudGl0bGVtZW50cyBBcHBsZSBncmFudHMpLgozLiBUaGUgUnVzdCBjb3JlIHdpcmVkIGluIHZpYSBGRkkgKGBjb3JlL2JpbmRpbmdzL3N3aWZ0L2AgaXMgZW1wdHkKICAgZm9yIG5vdykgYW5kIGEgbG9jYWwgRE5TIHR1bm5lbCAocGxhbm5lZDogYE5FUGFja2V0VHVubmVsUHJvdmlkZXJgKS4KNC4gQSByZWFsIGRldmljZSB0byB0ZXN0IG9uIOKAlCB0aGUgaU9TIFNpbXVsYXRvciBjYW5ub3QgcnVuIE5ldHdvcmsKICAgRXh0ZW5zaW9ucyB0aGUgd2F5IGEgZGV2aWNlIGRvZXMuCgojIyBCdWlsZAoKUmVxdWlyZXMgbWFjT1MgKyBYY29kZS4gVGhlcmUgaXMgbm8gTGludXgvV2luZG93cyBidWlsZCBmb3IgdGhlIGFwcC4KVGhlIFJ1c3QgY29yZSBhbG9uZSBidWlsZHMgYW5kIHRlc3RzIG9uIExpbnV4OiBzZWUgYGNvcmUvZW5naW5lYC4K
+# AdGuardian iOS app
+
+Status: **implemented, never built or tested** (no macOS/Xcode in this
+environment). The code is complete; the first build must happen on a
+Mac.
+
+## What exists
+
+- `AdGuardian/` — SwiftUI app: dashboard with a protection toggle
+  wired to the tunnel via `TunnelManager` (NETunnelProviderManager)
+  and statistics read from the App Group defaults.
+- `NetworkExtension/` — `PacketTunnelProvider`, a real
+  `NEPacketTunnelProvider`: reads packets from the tunnel, asks the
+  Rust core for each DNS query, answers blocked domains locally and
+  forwards the rest to 1.1.1.1.
+- `AdGuardian.xcodeproj` — hand-written Xcode project (build not
+  verified). It references the Swift sources, the entitlements and
+  the blocklist/allowlist as extension resources.
+
+## What is still missing (before this does anything real)
+
+1. The Rust core built for iOS: run `scripts/build-ios-core.sh` on
+   macOS and add the resulting `AdGuardianCore.xcframework` to the
+   AdGuardianNetworkExtension target (see `docs/development.md`).
+2. The Network Extension entitlement (`packet-tunnel`) and the App
+   Group `group.com.mohamadjaafri.adguardian` in a paid Apple
+   Developer account.
+3. A real device to test on — the iOS Simulator cannot run Network
+   Extensions the way a device does.
+
+## Build
+
+Requires macOS + Xcode. There is no Linux/Windows build for the app.
+The Rust core alone builds and tests on Linux: see `core/engine`.
