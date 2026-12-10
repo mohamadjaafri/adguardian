@@ -1,1 +1,4 @@
-IyBLb3RsaW4gYmluZGluZ3MgKHBsYW5uZWQsIEFuZHJvaWQgcGhhc2UpCgpGRkkgYmluZGluZ3MgZnJvbSB0aGUgUnVzdCBjb3JlIChgY29yZS9lbmdpbmVgLCBgY2R5bGliYCkgdG8gS290bGluCnZpYSBKTkkuIE5vdCBpbXBsZW1lbnRlZCB5ZXQg4oCUIEFuZHJvaWQgY29tZXMgYWZ0ZXIgdGhlIGlPUyBNVlAuCg==
+# Kotlin bindings (planned, Android phase)
+
+FFI bindings from the Rust core (`core/engine`, `cdylib`) to Kotlin
+via JNI. Not implemented yet — Android comes after the iOS MVP.
