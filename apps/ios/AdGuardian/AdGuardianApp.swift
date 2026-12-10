@@ -1,1 +1,17 @@
-aW1wb3J0IFN3aWZ0VUkKCi8vLyBBZEd1YXJkaWFuIGlPUyBhcHAgZW50cnkgcG9pbnQuCi8vLwovLy8gU3RhdHVzOiBza2VsZXRvbiAodjAuMSBzY2FmZm9sZGluZykuIFRoZSBkYXNoYm9hcmQgYmVsb3cgaXMgVUkgb25seToKLy8vIHRoZSBwcm90ZWN0aW9uIHRvZ2dsZSBkb2VzIG5vdCB5ZXQgZW5hYmxlIGFueSBzeXN0ZW0td2lkZSBmaWx0ZXJpbmcsCi8vLyBhbmQgdGhlIHN0YXRpc3RpY3MgYXJlIHBsYWNlaG9sZGVycy4gUmVhbCBmaWx0ZXJpbmcgcmVxdWlyZXMgdGhlCi8vLyBOZXR3b3JrIEV4dGVuc2lvbiB0YXJnZXQgKGFwcHMvaW9zL05ldHdvcmtFeHRlbnNpb24pIHBsdXMgdGhlCi8vLyBOZXR3b3JrIEV4dGVuc2lvbiBlbnRpdGxlbWVudCwgYW5kIGEgbWFjT1MvWGNvZGUgYnVpbGQuCkBtYWluCnN0cnVjdCBBZEd1YXJkaWFuQXBwOiBBcHAgewogICAgdmFyIGJvZHk6IHNvbWUgU2NlbmUgewogICAgICAgIFdpbmRvd0dyb3VwIHsKICAgICAgICAgICAgQ29udGVudFZpZXcoKQogICAgICAgIH0KICAgIH0KfQo=
+import SwiftUI
+
+/// AdGuardian iOS app entry point.
+///
+/// The dashboard (ContentView) is wired to the packet tunnel via
+/// TunnelManager (NETunnelProviderManager). Filtering itself runs in
+/// the Network Extension target (apps/ios/NetworkExtension). Requires
+/// macOS + Xcode, the Network Extension entitlement and a real iPhone;
+/// the tunnel has not been built or tested yet.
+@main
+struct AdGuardianApp: App {
+    var body: some Scene {
+        WindowGroup {
+            ContentView()
+        }
+    }
+}
