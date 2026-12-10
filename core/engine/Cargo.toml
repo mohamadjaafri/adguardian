@@ -1,1 +1,14 @@
-W3BhY2thZ2VdCm5hbWUgPSAiYWRndWFyZGlhbi1jb3JlIgp2ZXJzaW9uID0gIjAuMS4wIgplZGl0aW9uID0gIjIwMjEiCmRlc2NyaXB0aW9uID0gIkFkR3VhcmRpYW4gZmlsdGVyIGVuZ2luZSBjb3JlOiBkb21haW4gbWF0Y2hpbmcsIGJsb2NrbGlzdCBhbmQgYWxsb3dsaXN0IChsb2NhbC1maXJzdCkiCmxpY2Vuc2UgPSAiTUlUIgoKW2xpYl0KbmFtZSA9ICJhZGd1YXJkaWFuX2NvcmUiCmNyYXRlLXR5cGUgPSBbImNkeWxpYiIsICJybGliIl0KCltkZXBlbmRlbmNpZXNdCgpbZGV2LWRlcGVuZGVuY2llc10K
+[package]
+name = "adguardian-core"
+version = "0.1.0"
+edition = "2021"
+description = "AdGuardian filter engine core: domain matching, blocklist and allowlist (local-first)"
+license = "MIT"
+
+[lib]
+name = "adguardian_core"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+
+[dev-dependencies]
