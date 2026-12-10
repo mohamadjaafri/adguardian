@@ -1,1 +1,17 @@
-IyBDb250cmlidXRpbmcgdG8gQWRHdWFyZGlhbgoKIyMgR3JvdW5kIHJ1bGVzCgotIEtlZXAgZmlsdGVyaW5nIGxvY2FsLWZpcnN0OiBubyBjbG91ZCBiYWNrZW5kIGZvciB0aGUgTVZQLCBubyBETlMKICBoaXN0b3J5IHN0b3JlZC4KLSBEbyBub3QgY29weSBhIGNvbW11bml0eSBibG9ja2xpc3Qgd2l0aG91dCBjaGVja2luZyBpdHMgbGljZW5jZS4KLSBEbyBub3QgY2xhaW0gZnVuY3Rpb25hbGl0eSB0aGF0IGlzIG5vdCBpbXBsZW1lbnRlZCBhbmQgdGVzdGVkLgotIFJ1c3QgY29kZSBtdXN0IHBhc3MgYGNhcmdvIGZtdCAtLWNoZWNrYCwgYGNhcmdvIGNsaXBweSAtLSAtRCB3YXJuaW5nc2AKICBhbmQgYGNhcmdvIHRlc3RgIGJlZm9yZSBhIFBSIGlzIG1lcmdlZC4KCiMjIFdvcmtmbG93CgoxLiBPcGVuIGFuIGlzc3VlIG9yIHBpY2sgYW4gZXhpc3Rpbmcgb25lLgoyLiBXb3JrIG9uIGEgYnJhbmNoLCBrZWVwIFBScyBzbWFsbCBhbmQgZm9jdXNlZC4KMy4gQWRkIG9yIHVwZGF0ZSB0ZXN0cyBmb3IgYmVoYXZpb3VyIGNoYW5nZXMgaW4gdGhlIFJ1c3QgY29yZS4KNC4gVXBkYXRlIGBkb2NzL2Agd2hlbiBhcmNoaXRlY3R1cmUgb3IgbGltaXRzIGNoYW5nZS4K
+# Contributing to AdGuardian
+
+## Ground rules
+
+- Keep filtering local-first: no cloud backend for the MVP, no DNS
+  history stored.
+- Do not copy a community blocklist without checking its licence.
+- Do not claim functionality that is not implemented and tested.
+- Rust code must pass `cargo fmt --check`, `cargo clippy -- -D warnings`
+  and `cargo test` before a PR is merged.
+
+## Workflow
+
+1. Open an issue or pick an existing one.
+2. Work on a branch, keep PRs small and focused.
+3. Add or update tests for behaviour changes in the Rust core.
+4. Update `docs/` when architecture or limits change.
