@@ -85,13 +85,15 @@ final class PacketTunnelProvider: NEPacketTunnelProvider {
 
     // MARK: - Lifecycle
 
-    override func startTunnel(options: [String: NSObject]?) throws {
+    override func startTunnel(options: [String: NSObject]?,
+                              completionHandler: @escaping (Error?) -> Void) {
         let engine = rustEngineNew()
         guard let engine else {
-            throw NSError(
+            completionHandler(NSError(
                 domain: "AdGuardian", code: 1,
                 userInfo: [NSLocalizedDescriptionKey: "Could not create the Rust filter engine."]
-            )
+            ))
+            return
         }
         self.engine = engine
         do {
@@ -99,7 +101,9 @@ final class PacketTunnelProvider: NEPacketTunnelProvider {
         } catch {
             rustEngineFree(engine)
             self.engine = nil
-            throw error
+            // Fail closed: without rules the tunnel must not start.
+            completionHandler(error)
+            return
         }
 
         let settings = NEPacketTunnelNetworkSettings(tunnelRemoteAddress: Self.tunnelDNSAddress)
@@ -116,9 +120,15 @@ final class PacketTunnelProvider: NEPacketTunnelProvider {
             if let error {
                 // Fail closed: without tunnel settings there is no filtering.
                 NSLog("AdGuardian: failed to set tunnel settings: \(error)")
+                if let engine = self.engine {
+                    rustEngineFree(engine)
+                    self.engine = nil
+                }
+                completionHandler(error)
                 return
             }
             self.readPackets()
+            completionHandler(nil)
         }
     }
 
