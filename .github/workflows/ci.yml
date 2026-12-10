@@ -22,8 +22,9 @@ jobs:
       - name: Tests
         run: cargo test --manifest-path core/engine/Cargo.toml
 
-  # iOS build: runs only when an Xcode project exists. Until then this
-  # job is intentionally skipped (no .xcodeproj in the repo yet).
+  # iOS build: the Xcode project exists now, but building it needs
+  # signing and the Rust core built for iOS (scripts/build-ios-core.sh),
+  # so this job only checks the project is present for now.
   ios:
     name: iOS build
     runs-on: macos-latest
