@@ -1,6 +1,6 @@
 # Swift bindings
 
-C API of the Rust core (`core/engine`, `cdylib`):
+C API of the Rust core (`core/engine`, `staticlib`):
 `core/engine/src/ffi.rs` exports `adguardian_engine_new`,
 `adguardian_engine_load_rules_text`, `adguardian_engine_should_block`,
 `adguardian_dns_decide` and more. The header
