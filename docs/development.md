@@ -1,1 +1,82 @@
-IyBEZXZlbG9wbWVudAoKIyMgUnVzdCBjb3JlICh3b3JrcyBvbiBMaW51eC9tYWNPUy9XaW5kb3dzIHdpdGggV1NMMikKCmBgYHNoCmNkIGNvcmUvZW5naW5lCmNhcmdvIHRlc3QKY2FyZ28gZm10IC0tY2hlY2sKY2FyZ28gY2xpcHB5IC0tIC1EIHdhcm5pbmdzCmBgYAoKUmVxdWlyZXMgYSBzdGFibGUgUnVzdCB0b29sY2hhaW4gKGBydXN0dXBgKS4KCiMjIGlPUyBhcHAKClJlcXVpcmVzIG1hY09TICsgWGNvZGUgYW5kIGEgcmVhbCBpUGhvbmUgZm9yIE5ldHdvcmsgRXh0ZW5zaW9uIHRlc3RzLgoKIyMjIFhjb2RlLVByb2pla3Qgw7ZmZm5lbgoKMS4gUmVwbyBrbG9uZW4gdW5kIGluIFhjb2RlIGBhcHBzL2lvcy9BZEd1YXJkaWFuLnhjb2RlcHJvamAgw7ZmZm5lbi4KICAgKERhcyBQcm9qZWt0IHd1cmRlIHZvbiBIYW5kIGFuZ2VsZWd0IOKAlCBrZWluIFhjb2RlIGhpZXIgdm9yaGFuZGVuLAogICBkZXIgQnVpbGQgd3VyZGUgKipuaWNodCoqIHZlcmlmaXppZXJ0LikKMi4gSW0gVGFyZ2V0ICoqQWRHdWFyZGlhbioqOiB1bnRlciAqU2lnbmluZyAmIENhcGFiaWxpdGllcyogZWluIFRlYW0KICAgd8OkaGxlbiAoQXBwbGUgSUQgLyBEZXZlbG9wZXIgUHJvZ3JhbSkgdW5kICpBdXRvbWF0aWNhbGx5IG1hbmFnZQogICBzaWduaW5nKiBha3RpdmllcmVuLiBEaWUgQnVuZGxlLUlEIGlzdAogICBgY29tLm1vaGFtYWRqYWFmcmkuYWRndWFyZGlhbmAuCjMuIEltIFRhcmdldCAqKkFkR3VhcmRpYW5OZXR3b3JrRXh0ZW5zaW9uKio6IGRhc3NlbGJlIFRlYW0gd8OkaGxlbi4KICAgRGllIEJ1bmRsZS1JRCBpc3QKICAgYGNvbS5tb2hhbWFkamFhZnJpLmFkZ3VhcmRpYW4ubmV0d29yay1leHRlbnNpb25gLgo0LiBDYXBhYmlsaXR5IHByw7xmZW46IEJlaWRlIFRhcmdldHMgYnJhdWNoZW4gZGllIENhcGFiaWxpdHkKICAgKipOZXR3b3JrIEV4dGVuc2lvbnMqKiBtaXQgYGRucy1wcm94eWAKICAgKHNpZWhlIGBBZEd1YXJkaWFuLmVudGl0bGVtZW50c2AgdW5kCiAgIGBOZXR3b3JrRXh0ZW5zaW9uLmVudGl0bGVtZW50c2ApLiBEaWUgQXBwIEdyb3VwCiAgIGBncm91cC5jb20ubW9oYW1hZGphYWZyaS5hZGd1YXJkaWFuYCBpc3QgbnVyIGVpbiBQbGF0emhhbHRlcjoKICAgenVlcnN0IGluIGRlciBBcHBsZSBEZXZlbG9wZXIgQ29uc29sZSB1bnRlcgogICAqQ2VydGlmaWNhdGVzLCBJZGVudGlmaWVycyAmIFByb2ZpbGVzID4gSWRlbnRpZmllcnMgPiBBcHAgR3JvdXBzKgogICBhbmxlZ2VuLCBkYW5uIGluIFhjb2RlIGluIGJlaWRlbiBUYXJnZXRzIHVudGVyCiAgICpTaWduaW5nICYgQ2FwYWJpbGl0aWVzID4gQXBwIEdyb3VwcyogYWt0aXZpZXJlbi4KNS4gaVBob25lIHBlciBVU0IgYW5zY2hsaWXDn2VuLCBhbHMgUnVuLURlc3RpbmF0aW9uIHfDpGhsZW4gdW5kIGJhdWVuCiAgIChDbWQrUikuIE5ldHdvcmsgRXh0ZW5zaW9ucyBsYXVmZW4gbmljaHQgaW0gU2ltdWxhdG9yLgo2LiBBdWYgZGVtIGlQaG9uZTogKkVpbnN0ZWxsdW5nZW4gPiBBbGxnZW1laW4gPiBWUE4gJiBHZXLDpHRldmVyd2FsdHVuZyoKICAg4oCUIEFkR3VhcmRpYW4gYWxzIFZQTi9ETlMtUHJveHkgZXJsYXViZW4sIHdlbm4gaU9TIGRhbmFjaCBmcmFndC4KICAgSGlud2VpczogRGVyIGFrdHVlbGxlIGBETlNQcm94eVByb3ZpZGVyYCBpc3QgZWluIEdlcsO8c3QgdW5kIGJyaWNodAogICBiZXd1c3N0IGFiIChgc3RhcnRQcm94eWAgbWVsZGV0ICJub3QgaW1wbGVtZW50ZWQgeWV0Iikg4oCUIGVpbgogICBlcmZvbGdyZWljaGVyIEJ1aWxkIGJlZGV1dGV0IG5vY2gga2VpbmVuIGZ1bmt0aW9uaWVyZW5kZW4gU2NodXR6LgoKIyMgTmV4dCBzdGVwcyAoaW4gb3JkZXIpCgoxLiBYY29kZSBwcm9qZWN0ICsgZW50aXRsZW1lbnRzOiBgYXBwcy9pb3MvQWRHdWFyZGlhbi54Y29kZXByb2pgIGV4aXN0cwogICAoaGFuZC13cml0dGVuLCBidWlsZCBub3QgeWV0IHZlcmlmaWVkIG9uIG1hY09TL1hjb2RlKTsgYXBwIGJ1aWxkcwogICBhbmQgcnVucyBvbiBhIHJlYWwgZGV2aWNlLCBzaWduaW5nL3RlYW0vQXBwIEdyb3VwIHNldCB1cC4KMi4gU3dpZnQgRkZJIGJpbmRpbmdzIHRvIHRoZSBSdXN0IGNvcmUuCjMuIExvY2FsIEROUyB0dW5uZWwgKGBORVBhY2tldFR1bm5lbFByb3ZpZGVyYCkgdXNpbmcgdGhlIGNvcmUuCjQuIERhc2hib2FyZCB3aXJlZCB0byByZWFsIHN0YXRpc3RpY3MuCjUuIEZpbHRlci1saXN0IHVwZGF0ZSBtZWNoYW5pc20gKHBpbm5lZCwgY2hlY2tzdW1tZWQgZG93bmxvYWRzKS4KNi4gQW5kcm9pZCBwb3J0IChLb3RsaW4gKyBWcG5TZXJ2aWNlKS4K
+# Development
+
+## Rust core (works on Linux/macOS/Windows with WSL2)
+
+```sh
+cd core/engine
+cargo test
+cargo fmt --check
+cargo clippy -- -D warnings
+```
+
+Requires a stable Rust toolchain (`rustup`). 19 tests: 10 filter
+engine, 6 DNS decision, 3 FFI.
+
+## iOS app
+
+Requires macOS + Xcode and a real iPhone for Network Extension tests.
+The iOS code has never been built — there is no macOS/Xcode in this
+environment. Do not claim a successful build until Xcode says so.
+
+### 1. Build the Rust core for iOS
+
+```sh
+scripts/build-ios-core.sh
+```
+
+This builds `libadguardian_core.a` for `aarch64-apple-ios` and packs
+it into `AdGuardianCore.xcframework` (headers from
+`core/bindings/swift/AdGuardianCore.h`). Requires `rustup target add
+aarch64-apple-ios` and Xcode's `xcodebuild`.
+
+### 2. Xcode-Projekt öffnen
+
+1. Repo klonen und in Xcode `apps/ios/AdGuardian.xcodeproj` öffnen.
+   (Das Projekt wurde von Hand angelegt — kein Xcode hier vorhanden,
+   der Build wurde **nicht** verifiziert.)
+2. Das `AdGuardianCore.xcframework` aus Schritt 1 in Xcode zum Target
+   **AdGuardianNetworkExtension** hinzufügen (Embed & Sign: Do Not
+   Embed — es ist eine statische Library).
+3. Im Target **AdGuardian**: unter *Signing & Capabilities* ein Team
+   wählen (Apple ID / Developer Program) und *Automatically manage
+   signing* aktivieren. Die Bundle-ID ist
+   `com.mohamadjaafri.adguardian`.
+4. Im Target **AdGuardianNetworkExtension**: dasselbe Team wählen.
+   Die Bundle-ID ist
+   `com.mohamadjaafri.adguardian.network-extension`.
+5. Capability prüfen: Beide Targets brauchen die Capability
+   **Network Extensions** mit `packet-tunnel`
+   (siehe `AdGuardian.entitlements` und
+   `NetworkExtension.entitlements`). Die App Group
+   `group.com.mohamadjaafri.adguardian` ist nur ein Platzhalter:
+   zuerst in der Apple Developer Console unter
+   *Certificates, Identifiers & Profiles > Identifiers > App Groups*
+   anlegen, dann in Xcode in beiden Targets unter
+   *Signing & Capabilities > App Groups* aktivieren.
+   Ohne die App Group sieht die App die Statistiken der Extension
+   nicht (sie liest dann nur ihre eigenen Defaults).
+6. iPhone per USB anschließen, als Run-Destination wählen und bauen
+   (Cmd+R). Network Extensions laufen nicht im Simulator.
+7. Auf dem iPhone: *Einstellungen > Allgemein > VPN & Geräteverwaltung*
+   — AdGuardian als VPN erlauben, wenn iOS danach fragt. Danach den
+   Schalter in der App einschalten.
+
+### 3. Testen (erster echter Test)
+
+1. Schalter in der App einschalten, Status muss "connected" werden.
+2. Im Browser eine Seite mit Werbung öffnen, die eine geblockte
+   Domain lädt (z. B. eine Seite mit DoubleClick-Anzeigen) — die
+   Zähler in der App müssen steigen.
+3. Eine normale Seite öffnen (z. B. example.com) — sie muss normal
+   laden, der "Forwarded"-Zähler steigt.
+4. Eine Domain aus `filters/allowlist/allowlist.txt` darf nie
+   geblockt werden.
+
+## Next steps (in order)
+
+1. Mac-Build: `scripts/build-ios-core.sh`, Xcode-Projekt öffnen,
+   xcframework verlinken, auf einem echten iPhone bauen und testen.
+2. Erster Handy-Test (siehe oben) — erst dann darf behauptet werden,
+   dass Werbung geblockt wird.
+3. Filter-list update mechanism (pinned, checksummed downloads).
+4. Android port (Kotlin + VpnService).
