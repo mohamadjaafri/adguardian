@@ -1,1 +1,88 @@
-aW1wb3J0IFN3aWZ0VUkKCi8vLyBEYXNoYm9hcmQgc2tlbGV0b246IHByb3RlY3Rpb24gdG9nZ2xlLCBzdGF0aXN0aWNzIHBsYWNlaG9sZGVycywKLy8vIGFsbG93bGlzdCBwbGFjZWhvbGRlci4gTm8gZmlsdGVyaW5nIGlzIHdpcmVkIHVwIHlldC4Kc3RydWN0IENvbnRlbnRWaWV3OiBWaWV3IHsKICAgIEBTdGF0ZSBwcml2YXRlIHZhciBwcm90ZWN0aW9uRW5hYmxlZCA9IGZhbHNlCiAgICBAU3RhdGUgcHJpdmF0ZSB2YXIgYmxvY2tlZFRvZGF5ID0gMAogICAgQFN0YXRlIHByaXZhdGUgdmFyIGFsbG93ZWRUb2RheSA9IDAKCiAgICB2YXIgYm9keTogc29tZSBWaWV3IHsKICAgICAgICBOYXZpZ2F0aW9uU3RhY2sgewogICAgICAgICAgICBMaXN0IHsKICAgICAgICAgICAgICAgIFNlY3Rpb24oIlByb3RlY3Rpb24iKSB7CiAgICAgICAgICAgICAgICAgICAgVG9nZ2xlKCJCbG9jayBhZHMgb24gdGhpcyBkZXZpY2UiLCBpc09uOiAkcHJvdGVjdGlvbkVuYWJsZWQpCiAgICAgICAgICAgICAgICAgICAgVGV4dChwcm90ZWN0aW9uRW5hYmxlZAogICAgICAgICAgICAgICAgICAgICAgICA/ICJQcm90ZWN0aW9uIHJlcXVlc3RlZCDigJQgbm90IHlldCBhY3RpdmUgKE5ldHdvcmsgRXh0ZW5zaW9uIG5vdCB3aXJlZCB1cCkuIgogICAgICAgICAgICAgICAgICAgICAgICA6ICJQcm90ZWN0aW9uIGlzIG9mZi4iKQogICAgICAgICAgICAgICAgICAgICAgICAuZm9udCguZm9vdG5vdGUpCiAgICAgICAgICAgICAgICAgICAgICAgIC5mb3JlZ3JvdW5kU3R5bGUoLnNlY29uZGFyeSkKICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICBTZWN0aW9uKCJUb2RheSIpIHsKICAgICAgICAgICAgICAgICAgICBMYWJlbGVkQ29udGVudCgiQmxvY2tlZCByZXF1ZXN0cyIsIHZhbHVlOiAiXChibG9ja2VkVG9kYXkpIikKICAgICAgICAgICAgICAgICAgICBMYWJlbGVkQ29udGVudCgiQWxsb3dlZCByZXF1ZXN0cyIsIHZhbHVlOiAiXChhbGxvd2VkVG9kYXkpIikKICAgICAgICAgICAgICAgICAgICBUZXh0KCJTdGF0aXN0aWNzIGFyZSBwbGFjZWhvbGRlcnMgdW50aWwgdGhlIE5ldHdvcmsgRXh0ZW5zaW9uIHJlcG9ydHMgcmVhbCBjb3VudHMuIikKICAgICAgICAgICAgICAgICAgICAgICAgLmZvbnQoLmZvb3Rub3RlKQogICAgICAgICAgICAgICAgICAgICAgICAuZm9yZWdyb3VuZFN0eWxlKC5zZWNvbmRhcnkpCiAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgU2VjdGlvbigiQWxsb3dsaXN0IikgewogICAgICAgICAgICAgICAgICAgIFRleHQoIk5vIGFsbG93bGlzdGVkIGRvbWFpbnMgeWV0LiBBbGxvd2xpc3QgbWFuYWdlbWVudCBpcyBub3QgaW1wbGVtZW50ZWQgaW4gdGhpcyBza2VsZXRvbi4iKQogICAgICAgICAgICAgICAgICAgICAgICAuZm9udCguZm9vdG5vdGUpCiAgICAgICAgICAgICAgICAgICAgICAgIC5mb3JlZ3JvdW5kU3R5bGUoLnNlY29uZGFyeSkKICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICBTZWN0aW9uKCJBYm91dCIpIHsKICAgICAgICAgICAgICAgICAgICBUZXh0KCJBZEd1YXJkaWFuIGZpbHRlcnMgRE5TIHJlcXVlc3RzIG9uLWRldmljZS4gTm8gYWNjb3VudCwgbm8gY2xvdWQgYmFja2VuZCBpbiB0aGUgTVZQLiIpCiAgICAgICAgICAgICAgICAgICAgICAgIC5mb250KC5mb290bm90ZSkKICAgICAgICAgICAgICAgICAgICAgICAgLmZvcmVncm91bmRTdHlsZSguc2Vjb25kYXJ5KQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIC5uYXZpZ2F0aW9uVGl0bGUoIkFkR3VhcmRpYW4iKQogICAgICAgIH0KICAgIH0KfQoKI1ByZXZpZXcgewogICAgQ29udGVudFZpZXcoKQp9Cg==
+import SwiftUI
+
+/// AdGuardian dashboard: protection toggle wired to the real tunnel
+/// (TunnelManager / NETunnelProviderManager) and statistics read from
+/// the App Group defaults the extension writes.
+///
+/// Honest state: the toggle starts/stops the packet tunnel, and the
+/// counts are real once the extension runs on a real iPhone. The
+/// tunnel code itself is implemented but has never been built or run
+/// (no macOS/Xcode here) — see docs/development.md.
+struct ContentView: View {
+    @StateObject private var tunnel = TunnelManager()
+    @State private var isChanging = false
+
+    var body: some View {
+        NavigationStack {
+            List {
+                Section("Protection") {
+                    Toggle("Block ads on this device", isOn: Binding(
+                        get: { tunnel.isRunning },
+                        set: { newValue in
+                            isChanging = true
+                            Task {
+                                await tunnel.setProtection(enabled: newValue)
+                                await tunnel.refresh()
+                                isChanging = false
+                            }
+                        }
+                    ))
+                    .disabled(isChanging)
+                    Text(statusText)
+                        .font(.footnote)
+                        .foregroundStyle(.secondary)
+                    if let error = tunnel.lastError {
+                        Text(error)
+                            .font(.footnote)
+                            .foregroundStyle(.red)
+                    }
+                }
+
+                Section("Today") {
+                    LabeledContent("Blocked requests", value: "\(tunnel.blockedToday)")
+                    LabeledContent("Forwarded requests", value: "\(tunnel.forwardedToday)")
+                    Text("Counts are written by the Network Extension and reset daily. They stay 0 until the tunnel has run on a real iPhone.")
+                        .font(.footnote)
+                        .foregroundStyle(.secondary)
+                }
+
+                Section("Allowlist") {
+                    Text("Domains in filters/allowlist/allowlist.txt are never blocked, even if a blocklist rule would match them. Edit the file and rebuild the extension to change it.")
+                        .font(.footnote)
+                        .foregroundStyle(.secondary)
+                }
+
+                Section("About") {
+                    Text("AdGuardian filters DNS requests on-device with a local Rust filter core. No account, no cloud backend, no DNS history stored.")
+                        .font(.footnote)
+                        .foregroundStyle(.secondary)
+                }
+            }
+            .navigationTitle("AdGuardian")
+            .toolbar {
+                Button("Refresh") {
+                    Task { await tunnel.refresh() }
+                }
+            }
+            .task {
+                await tunnel.refresh()
+            }
+        }
+    }
+
+    private var statusText: String {
+        switch tunnel.status {
+        case .connected: return "Protection is on — DNS queries go through the AdGuardian tunnel."
+        case .connecting: return "Connecting…"
+        case .disconnecting: return "Disconnecting…"
+        case .disconnected: return "Protection is off."
+        case .invalid: return "Tunnel not configured yet. Turn protection on to create the VPN configuration (iOS will ask for permission)."
+        case .reasserting: return "Reconnecting…"
+        @unknown default: return "Unknown tunnel status."
+        }
+    }
+}
+
+#Preview {
+    ContentView()
+}
