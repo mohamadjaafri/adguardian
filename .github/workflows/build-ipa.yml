@@ -59,7 +59,7 @@ jobs:
           targets: aarch64-apple-ios
 
       - name: Build Rust core for iOS
-        run: scripts/build-ios-core.sh
+        run: bash scripts/build-ios-core.sh
 
       - name: Show Xcode version
         run: xcodebuild -version
