@@ -1,1 +1,22 @@
-IyBSdXN0CioqL3RhcmdldC8KQ2FyZ28ubG9jawoKIyBYY29kZSAvIG1hY09TCioueGNvZGVwcm9qL3hjdXNlcmRhdGEvCioueGN3b3Jrc3BhY2UveGN1c2VyZGF0YS8KRGVyaXZlZERhdGEvCiouaXBhCiouZFNZTS56aXAKKi5kU1lNCi5EU19TdG9yZQp4Y3VzZXJkYXRhLwoqLnhjY2hlY2tvdXQKKi54Y3NjbWJsdWVwcmludAoKIyBTd2lmdAouYnVpbGQvCgojIEdlbmVyYWwKLmVudgoqLmxvZwo=
+# Rust
+**/target/
+Cargo.lock
+
+# Xcode / macOS
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+DerivedData/
+*.ipa
+*.dSYM.zip
+*.dSYM
+.DS_Store
+xcuserdata/
+*.xccheckout
+*.xcscmblueprint
+
+# Swift
+.build/
+
+# General
+.env
+*.log
