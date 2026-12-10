@@ -1,1 +1,14 @@
-IyBTZWN1cml0eSBub3RlcwoKLSBUaGUgZmlsdGVyIGVuZ2luZSBpcyBwdXJlLCBsb2NhbCBkb21haW4gbWF0Y2hpbmcuIEl0IG1ha2VzIG5vCiAgbmV0d29yayByZXF1ZXN0cyBhbmQgc3RvcmVzIG5vIEROUyBoaXN0b3J5LgotIEZhaWwgY2xvc2VkIG9uIGVycm9yOiBpZiB0aGUgZXh0ZW5zaW9uIGNhbm5vdCBsb2FkIGl0cyBydWxlcywgaXQKICBtdXN0IG5vdCBzaWxlbnRseSBwcmV0ZW5kIHRvIHByb3RlY3QgKHRoZSBjdXJyZW50IHNrZWxldG9uIGZhaWxzCiAgYHN0YXJ0UHJveHlgIGxvdWRseSBmb3IgZXhhY3RseSB0aGlzIHJlYXNvbikuCi0gQmxvY2tlZCBETlMgYW5zd2VycyBtdXN0IG5ldmVyIHJlZGlyZWN0IHRoZSB1c2VyIHRvIGFuIGF0dGFja2VyCiAgY29udHJvbGxlZCBwYWdlOyB0aGUgcGxhbm5lZCBiZWhhdmlvdXIgaXMgYSBsb2NhbCBOWERPTUFJTiAvIGVtcHR5CiAgYW5zd2VyLCBub3QgYSByZWRpcmVjdC4KLSBGaWx0ZXIgbGlzdHMgY29tZSBmcm9tIGNvbW11bml0eSBzb3VyY2VzOiBvbmx5IHVzZSBsaXN0cyB3aG9zZQogIGxpY2VuY2UgYWxsb3dzIHJlZGlzdHJpYnV0aW9uLCBhbmQgcGluL2NoZWNrc3VtIHVwZGF0ZXMuCi0gVGhpcyBkb2N1bWVudCBpcyBhIHN0YXJ0aW5nIHBvaW50LCBub3QgYSBzZWN1cml0eSBhdWRpdC4K
+# Security notes
+
+- The filter engine is pure, local domain matching. It makes no
+  network requests and stores no DNS history.
+- Fail closed on error: if the extension cannot load its rules,
+  `startTunnel` throws and the tunnel does not start — it never
+  silently pretends to protect.
+- Blocked DNS answers are local 0.0.0.0 / :: answers (TTL 60, see
+  `core/engine/src/dns.rs`), never a redirect to another page.
+- The bundled blocklist is hand-picked (see
+  `filters/default/blocklist.txt`); any community list added later
+  must have a licence that allows redistribution, and updates must be
+  pinned and checksummed.
+- This document is a starting point, not a security audit.
