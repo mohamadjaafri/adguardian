@@ -34,9 +34,13 @@ aarch64-apple-ios` and Xcode's `xcodebuild`.
 1. Repo klonen und in Xcode `apps/ios/AdGuardian.xcodeproj` öffnen.
    (Das Projekt wurde von Hand angelegt — kein Xcode hier vorhanden,
    der Build wurde **nicht** verifiziert.)
-2. Das `AdGuardianCore.xcframework` aus Schritt 1 in Xcode zum Target
-   **AdGuardianNetworkExtension** hinzufügen (Embed & Sign: Do Not
-   Embed — es ist eine statische Library).
+2. Das `AdGuardianCore.xcframework` aus Schritt 1 ist bereits
+   im Xcode-Projekt verlinkt (Target **AdGuardianNetworkExtension**,
+   `FRAMEWORK_SEARCH_PATHS` zeigt auf das Repo-Root). Es muss
+   nicht mehr von Hand in Xcode hinzugefügt werden — es muss nur
+   vor dem Build erzeugt worden sein (Schritt 1). Die CI
+   (`.github/workflows/build-ipa.yml`) macht genau das und baut
+   danach die App unsigniert (`CODE_SIGNING_ALLOWED=NO`).
 3. Im Target **AdGuardian**: unter *Signing & Capabilities* ein Team
    wählen (Apple ID / Developer Program) und *Automatically manage
    signing* aktivieren. Die Bundle-ID ist
@@ -75,7 +79,13 @@ aarch64-apple-ios` and Xcode's `xcodebuild`.
 ## Next steps (in order)
 
 1. Mac-Build: `scripts/build-ios-core.sh`, Xcode-Projekt öffnen,
-   xcframework verlinken, auf einem echten iPhone bauen und testen.
+   auf einem echten iPhone bauen und testen. Alternativ ohne Mac:
+   kostenloser Sideload-Weg — GitHub Actions baut die unsignierte
+   `.ipa` (`.github/workflows/build-ipa.yml`), Installation per
+   AltStore, siehe `docs/sideloading.md`. Achtung: Der
+   `.ipa`-Workflow ist neu und noch nie erfolgreich gelaufen, und
+   ob eine kostenlose Apple ID die Packet-Tunnel-Berechtigung
+   signieren darf, ist ungetestet.
 2. Erster Handy-Test (siehe oben) — erst dann darf behauptet werden,
    dass Werbung geblockt wird.
 3. Filter-list update mechanism (pinned, checksummed downloads).
