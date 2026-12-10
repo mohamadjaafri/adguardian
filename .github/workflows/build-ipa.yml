@@ -1,0 +1,98 @@
+name: Build unsigned .ipa (sideloading)
+
+# Builds AdGuardian for a real iPhone WITHOUT any signing, so the
+# resulting .ipa can be sideloaded for free with AltStore
+# (docs/sideloading.md). No Apple Developer account is used here,
+# no certificate, no provisioning profile.
+#
+# How it works:
+#   1. Build the Rust core for aarch64-apple-ios and pack it into
+#      AdGuardianCore.xcframework (scripts/build-ios-core.sh).
+#      The Xcode project links that xcframework into the
+#      AdGuardianNetworkExtension target (see project.pbxproj).
+#   2. xcodebuild builds the app for a generic iOS device with
+#      CODE_SIGNING_ALLOWED=NO — no archive/export step, because
+#      -exportArchive needs signing.
+#   3. The built AdGuardian.app is packed by hand into
+#      Payload/AdGuardian.app and zipped as AdGuardian.ipa.
+#      AltStore re-signs the unsigned .ipa with the user's own
+#      (free) Apple ID when installing it.
+#
+# Honest limits (read before trusting the artifact):
+#   - This workflow has NEVER run successfully yet. The iOS code
+#     has never been built anywhere. The first run may fail, e.g.
+#     because the hand-written project file is wrong, the
+#     xcframework link is wrong, or the entitlements cannot be
+#     built unsigned.
+#   - A Network Extension with the packet-tunnel entitlement may
+#     NOT be signable with a free Apple ID at all. If AltStore
+#     refuses to sign/install the extension, that is an Apple
+#     restriction, not a bug in this workflow — see
+#     docs/sideloading.md ("Wenn es nicht klappt").
+#   - The .ipa is unsigned. Never install an unsigned .ipa from
+#     an untrusted source; this artifact is built from this repo.
+#   - GitHub Actions macOS runners are free for public repos
+#     (2,000 minutes/month on the free plan, macOS counts 10x).
+#     The artifact is kept for 90 days.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "apps/ios/**"
+      - "core/**"
+      - "filters/**"
+      - "scripts/build-ios-core.sh"
+      - ".github/workflows/build-ipa.yml"
+  workflow_dispatch:
+
+jobs:
+  build-ipa:
+    name: Build unsigned .ipa
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Rust
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-apple-ios
+
+      - name: Build Rust core for iOS
+        run: scripts/build-ios-core.sh
+
+      - name: Show Xcode version
+        run: xcodebuild -version
+
+      - name: Build app (unsigned, generic iOS device)
+        run: |
+          xcodebuild \
+            -project apps/ios/AdGuardian.xcodeproj \
+            -scheme AdGuardian \
+            -sdk iphoneos \
+            -configuration Release \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGN_IDENTITY= \
+            CODE_SIGN_STYLE=Manual \
+            DEVELOPMENT_TEAM=
+
+      - name: Pack .ipa
+        run: |
+          APP="build/Build/Products/Release-iphoneos/AdGuardian.app"
+          test -d "$APP" || { echo "ERROR: $APP not found"; ls -R build/Build/Products/ || true; exit 1; }
+          ls -R "$APP"
+          test -d "$APP/PlugIns/AdGuardianNetworkExtension.appex" \
+            || { echo "ERROR: Network Extension (.appex) missing inside the app"; exit 1; }
+          mkdir -p Payload
+          cp -R "$APP" Payload/
+          zip -r -y AdGuardian.ipa Payload
+          ls -lh AdGuardian.ipa
+
+      - name: Upload .ipa artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: AdGuardian-ipa
+          path: AdGuardian.ipa
+          if-no-files-found: error
+          retention-days: 90

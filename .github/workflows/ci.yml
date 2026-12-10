@@ -22,9 +22,10 @@ jobs:
       - name: Tests
         run: cargo test --manifest-path core/engine/Cargo.toml
 
-  # iOS build: the Xcode project exists now, but building it needs
-  # signing and the Rust core built for iOS (scripts/build-ios-core.sh),
-  # so this job only checks the project is present for now.
+  # iOS build: the real (unsigned) build lives in
+  # .github/workflows/build-ipa.yml, which produces the .ipa for
+  # free sideloading (docs/sideloading.md). This job only checks
+  # the project is present for now.
   ios:
     name: iOS build
     runs-on: macos-latest
