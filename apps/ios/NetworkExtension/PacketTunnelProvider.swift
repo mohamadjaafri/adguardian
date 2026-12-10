@@ -190,6 +190,7 @@ final class PacketTunnelProvider: NEPacketTunnelProvider {
 
         let dnsQuery = parsed.payload
         var out = [UInt8](repeating: 0, count: 4096)
+        let outCapacity = out.count
         let result = dnsQuery.withUnsafeBytes { queryPtr in
             out.withUnsafeMutableBytes { outPtr in
                 rustDNSDecide(
@@ -197,7 +198,7 @@ final class PacketTunnelProvider: NEPacketTunnelProvider {
                     queryPtr.baseAddress?.assumingMemoryBound(to: UInt8.self),
                     dnsQuery.count,
                     outPtr.baseAddress?.assumingMemoryBound(to: UInt8.self),
-                    out.count
+                    outCapacity
                 )
             }
         }
@@ -233,14 +234,14 @@ final class PacketTunnelProvider: NEPacketTunnelProvider {
         )
         connection.stateUpdateHandler = { [weak self] state in
             if case .failed = state {
-                self?.pendingQueue.sync { self?.pending.removeValue(forKey: key) }
+                _ = self?.pendingQueue.sync { self?.pending.removeValue(forKey: key) }
                 connection.cancel()
             }
         }
         connection.start(queue: queue)
         connection.send(content: dnsQuery, completion: .contentProcessed { [weak self] error in
             if error != nil {
-                self?.pendingQueue.sync { self?.pending.removeValue(forKey: key) }
+                _ = self?.pendingQueue.sync { self?.pending.removeValue(forKey: key) }
                 connection.cancel()
             }
         })
@@ -248,7 +249,7 @@ final class PacketTunnelProvider: NEPacketTunnelProvider {
             guard let self else { return }
             defer { connection.cancel() }
             guard error == nil, let content, !content.isEmpty else {
-                self.pendingQueue.sync { self.pending.removeValue(forKey: key) }
+                _ = self.pendingQueue.sync { self.pending.removeValue(forKey: key) }
                 return
             }
             let pendingQuery: PendingQuery? = self.pendingQueue.sync {
