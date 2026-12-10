@@ -51,11 +51,27 @@ cargo clippy -- -D warnings
 
 ## iOS
 
-Requires macOS + Xcode, a paid Apple Developer account (Network
-Extension entitlement + App Group) and a real iPhone. The Rust core
-must first be built for iOS — see `docs/development.md` and
+Requires macOS + Xcode and a real iPhone. The Rust core must first
+be built for iOS — see `docs/development.md` and
 `scripts/build-ios-core.sh`. Then open
-`apps/ios/AdGuardian.xcodeproj` in Xcode.
+`apps/ios/AdGuardian.xcodeproj` in Xcode. Signing needs a Team
+(Apple ID / Developer Program); the project ships with
+`CODE_SIGN_STYLE = Automatic` and no team set.
+
+## Auf dem iPhone installieren (kostenlos, Sideloading)
+
+Kein MacBook, kein bezahlter Apple Developer Account nötig:
+GitHub Actions baut eine unsignierte `.ipa`
+(`.github/workflows/build-ipa.yml`), die per
+[AltStore](https://altstore.io) mit einer kostenlosen Apple ID
+auf dem iPhone installiert wird. Genaue Anleitung:
+[`docs/sideloading.md`](docs/sideloading.md).
+
+> Ehrlich: Der `.ipa`-Build ist neu und **noch nie erfolgreich
+> gelaufen**, und es ist nicht sicher, ob eine kostenlose Apple ID
+> eine Network Extension mit Packet-Tunnel-Berechtigung signieren
+> darf. Lies die Risiken in `docs/sideloading.md`, bevor du
+> Zeit investierst.
 
 ## Project layout
 

@@ -13,6 +13,7 @@ DerivedData/
 xcuserdata/
 *.xccheckout
 *.xcscmblueprint
+AdGuardianCore.xcframework/
 
 # Swift
 .build/
