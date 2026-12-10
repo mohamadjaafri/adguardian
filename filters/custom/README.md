@@ -1,1 +1,4 @@
-IyBDdXN0b20gcnVsZXMKClB1dCB5b3VyIG93biBibG9ja2xpc3QgcnVsZXMgaGVyZSwgb25lIGRvbWFpbiBwZXIgbGluZS4KTGluZXMgc3RhcnRpbmcgd2l0aCBgI2AgYXJlIGNvbW1lbnRzIGFuZCBhcmUgaWdub3JlZCBieSB0aGUgZW5naW5lLgo=
+# Custom rules
+
+Put your own blocklist rules here, one domain per line.
+Lines starting with `#` are comments and are ignored by the engine.
