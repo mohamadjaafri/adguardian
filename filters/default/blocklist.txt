@@ -1,1 +1,38 @@
-IyBBZEd1YXJkaWFuIGRlZmF1bHQgYmxvY2tsaXN0IOKAlCBFWEFNUExFIEZPUk1BVCBPTkxZLgojCiMgVGhpcyBmaWxlIGludGVudGlvbmFsbHkgY29udGFpbnMgTk8gcmVhbCBhZCBkb21haW5zIHlldC4KIyBEbyBub3QgY29weSBhIGNvbW11bml0eSBibG9ja2xpc3Qgd2hvbGVzYWxlOiBjaGVjayBpdHMgbGljZW5jZSBmaXJzdCwKIyB0aGVuIGFkZCBpdCBoZXJlIChvbmUgZG9tYWluIHBlciBsaW5lLCBgI2AgZm9yIGNvbW1lbnRzKS4KIwojIEV4YW1wbGUgZm9ybWF0ICh0aGVzZSBhcmUgTk9UIHJlYWwgYWQgZG9tYWlucywgZG8gbm90IGJsb2NrIHRoZW0pOgojIGFkcy5leGFtcGxlLmNvbQojIHRyYWNraW5nLmV4YW1wbGUub3JnCg==
+# AdGuardian default blocklist — STARTER LIST (v0.1).
+#
+# Hand-picked, one domain per line, `#` for comments. Every domain
+# below exists only to serve ads or tracking — blocking it cannot break
+# a site's own content. No community list was copied: this list was
+# written from public knowledge of well-known ad/tracker domains, so
+# there is no licence to check. It is intentionally small; extend it
+# in filters/custom/ or replace it with a licensed community list
+# (see docs/architecture.md) once the update mechanism exists.
+#
+# Google advertising
+doubleclick.net
+googlesyndication.com
+googleadservices.com
+adservice.google.com
+pagead2.googlesyndication.com
+2mdn.net
+# Amazon advertising
+amazon-adsystem.com
+# Yahoo advertising
+ads.yahoo.com
+# Microsoft advertising
+ads.microsoft.com
+# Ad-tech platforms (ad serving / real-time bidding only)
+adsrvr.org
+pubmatic.com
+rubiconproject.com
+openx.net
+adnxs.com
+criteo.com
+moatads.com
+doubleverify.com
+# Analytics / trackers that only exist for measurement
+scorecardresearch.com
+quantserve.com
+# Content recommendation ads
+outbrain.com
+taboola.com
