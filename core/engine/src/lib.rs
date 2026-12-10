@@ -1,1 +1,230 @@
-Ly8hIEFkR3VhcmRpYW4gZmlsdGVyIGVuZ2luZSBjb3JlLgovLyEKLy8hIExvY2FsLWZpcnN0IGRvbWFpbiBtYXRjaGluZzogYSBkb21haW4gaXMgYmxvY2tlZCB3aGVuIGl0IChvciBhIHBhcmVudAovLyEgZG9tYWluIG9mIGl0KSBhcHBlYXJzIGluIHRoZSBibG9ja2xpc3QsIHVubGVzcyBpdCBpcyBvbiB0aGUgYWxsb3dsaXN0LgovLyEgVGhlIGFsbG93bGlzdCBhbHdheXMgd2lucy4gTWF0Y2hpbmcgaXMgY2FzZS1pbnNlbnNpdGl2ZSBhbmQgaWdub3JlcyBhCi8vISBzaW5nbGUgdHJhaWxpbmcgZG90LiBObyBuZXR3b3JrIGFjY2Vzcywgbm8gdGVsZW1ldHJ5LCBubyBwZXJzaXN0ZW5jZQovLyEgYmV5b25kIHRoZSBpbi1tZW1vcnkgcnVsZSBzZXRzIGhlbGQgYnkgdGhlIGNhbGxlci4KCnVzZSBzdGQ6OmNvbGxlY3Rpb25zOjpIYXNoU2V0OwoKLy8vIE5vcm1hbGlzZSBhIGRvbWFpbiBmb3IgbWF0Y2hpbmc6IGxvd2VyY2FzZSwgc3RyaXAgd2hpdGVzcGFjZSBhbmQgb25lCi8vLyB0cmFpbGluZyBkb3QuIFJldHVybnMgYE5vbmVgIGZvciBhbiBlbXB0eSByZXN1bHQuCmZuIG5vcm1hbGlzZShkb21haW46ICZzdHIpIC0+IE9wdGlvbjxTdHJpbmc+IHsKICAgIGxldCBkID0gZG9tYWluLnRyaW0oKS50b19hc2NpaV9sb3dlcmNhc2UoKTsKICAgIGxldCBkID0gZC5zdHJpcF9zdWZmaXgoJy4nKS51bndyYXBfb3IoJmQpOwogICAgaWYgZC5pc19lbXB0eSgpIHsKICAgICAgICBOb25lCiAgICB9IGVsc2UgewogICAgICAgIFNvbWUoZC50b19zdHJpbmcoKSkKICAgIH0KfQoKLy8vIFRoZSBmaWx0ZXIgZW5naW5lOiBpbi1tZW1vcnkgYmxvY2tsaXN0ICsgYWxsb3dsaXN0LgojW2Rlcml2ZShEZWJ1ZywgRGVmYXVsdCldCnB1YiBzdHJ1Y3QgRmlsdGVyRW5naW5lIHsKICAgIGJsb2NrbGlzdDogSGFzaFNldDxTdHJpbmc+LAogICAgYWxsb3dsaXN0OiBIYXNoU2V0PFN0cmluZz4sCn0KCmltcGwgRmlsdGVyRW5naW5lIHsKICAgIC8vLyBDcmVhdGUgYW4gZW1wdHkgZW5naW5lIChub3RoaW5nIGJsb2NrZWQpLgogICAgcHViIGZuIG5ldygpIC0+IFNlbGYgewogICAgICAgIFNlbGY6OmRlZmF1bHQoKQogICAgfQoKICAgIC8vLyBMb2FkIGJsb2NrbGlzdCBydWxlcy4gRWFjaCBydWxlIGlzIGEgZG9tYWluIChvbmUgcGVyIGxpbmUgaW4gZmlsZXMpOwogICAgLy8vIGxpbmVzIHN0YXJ0aW5nIHdpdGggYCNgIGFuZCBlbXB0eSBsaW5lcyBhcmUgaWdub3JlZC4KICAgIC8vLyBSZXR1cm5zIHRoZSBudW1iZXIgb2YgcnVsZXMgYWN0dWFsbHkgYWRkZWQuCiAgICBwdWIgZm4gbG9hZF9ydWxlcygmbXV0IHNlbGYsIHJ1bGVzOiBWZWM8U3RyaW5nPikgLT4gdXNpemUgewogICAgICAgIGxldCBtdXQgYWRkZWQgPSAwOwogICAgICAgIGZvciBydWxlIGluIHJ1bGVzIHsKICAgICAgICAgICAgbGV0IHJ1bGUgPSBydWxlLnRyaW0oKTsKICAgICAgICAgICAgaWYgcnVsZS5pc19lbXB0eSgpIHx8IHJ1bGUuc3RhcnRzX3dpdGgoJyMnKSB7CiAgICAgICAgICAgICAgICBjb250aW51ZTsKICAgICAgICAgICAgfQogICAgICAgICAgICBpZiBsZXQgU29tZShkb21haW4pID0gbm9ybWFsaXNlKHJ1bGUpIHsKICAgICAgICAgICAgICAgIGlmIHNlbGYuYmxvY2tsaXN0Lmluc2VydChkb21haW4pIHsKICAgICAgICAgICAgICAgICAgICBhZGRlZCArPSAxOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIGFkZGVkCiAgICB9CgogICAgLy8vIExvYWQgYmxvY2tsaXN0IHJ1bGVzIGZyb20gbmV3bGluZS1zZXBhcmF0ZWQgdGV4dC4KICAgIHB1YiBmbiBsb2FkX3J1bGVzX2Zyb21fdGV4dCgmbXV0IHNlbGYsIHRleHQ6ICZzdHIpIC0+IHVzaXplIHsKICAgICAgICBzZWxmLmxvYWRfcnVsZXModGV4dC5saW5lcygpLm1hcChzdHI6OnRvX3N0cmluZykuY29sbGVjdCgpKQogICAgfQoKICAgIC8vLyBBZGQgYSBkb21haW4gdG8gdGhlIGFsbG93bGlzdC4gVGhlIGFsbG93bGlzdCBhbHdheXMgd2lucyBvdmVyIHRoZQogICAgLy8vIGJsb2NrbGlzdCwgaW5jbHVkaW5nIGZvciBzdWJkb21haW5zIG9mIGFuIGFsbG93bGlzdGVkIGRvbWFpbi4KICAgIHB1YiBmbiBhZGRfdG9fYWxsb3dsaXN0KCZtdXQgc2VsZiwgZG9tYWluOiAmc3RyKSAtPiBib29sIHsKICAgICAgICBtYXRjaCBub3JtYWxpc2UoZG9tYWluKSB7CiAgICAgICAgICAgIFNvbWUoZCkgPT4gc2VsZi5hbGxvd2xpc3QuaW5zZXJ0KGQpLAogICAgICAgICAgICBOb25lID0+IGZhbHNlLAogICAgICAgIH0KICAgIH0KCiAgICAvLy8gUmVtb3ZlIGEgZG9tYWluIGZyb20gdGhlIGFsbG93bGlzdC4gUmV0dXJucyB0cnVlIGlmIGl0IHdhcyBwcmVzZW50LgogICAgcHViIGZuIHJlbW92ZV9mcm9tX2FsbG93bGlzdCgmbXV0IHNlbGYsIGRvbWFpbjogJnN0cikgLT4gYm9vbCB7CiAgICAgICAgbWF0Y2ggbm9ybWFsaXNlKGRvbWFpbikgewogICAgICAgICAgICBTb21lKGQpID0+IHNlbGYuYWxsb3dsaXN0LnJlbW92ZSgmZCksCiAgICAgICAgICAgIE5vbmUgPT4gZmFsc2UsCiAgICAgICAgfQogICAgfQoKICAgIC8vLyBSZW1vdmUgYSBkb21haW4gZnJvbSB0aGUgYmxvY2tsaXN0LiBSZXR1cm5zIHRydWUgaWYgaXQgd2FzIHByZXNlbnQuCiAgICBwdWIgZm4gcmVtb3ZlX2Zyb21fYmxvY2tsaXN0KCZtdXQgc2VsZiwgZG9tYWluOiAmc3RyKSAtPiBib29sIHsKICAgICAgICBtYXRjaCBub3JtYWxpc2UoZG9tYWluKSB7CiAgICAgICAgICAgIFNvbWUoZCkgPT4gc2VsZi5ibG9ja2xpc3QucmVtb3ZlKCZkKSwKICAgICAgICAgICAgTm9uZSA9PiBmYWxzZSwKICAgICAgICB9CiAgICB9CgogICAgLy8vIE51bWJlciBvZiBibG9ja2VkIGRvbWFpbnMgY3VycmVudGx5IGxvYWRlZC4KICAgIHB1YiBmbiBibG9ja2xpc3RfbGVuKCZzZWxmKSAtPiB1c2l6ZSB7CiAgICAgICAgc2VsZi5ibG9ja2xpc3QubGVuKCkKICAgIH0KCiAgICAvLy8gTnVtYmVyIG9mIGFsbG93bGlzdGVkIGRvbWFpbnMgY3VycmVudGx5IGxvYWRlZC4KICAgIHB1YiBmbiBhbGxvd2xpc3RfbGVuKCZzZWxmKSAtPiB1c2l6ZSB7CiAgICAgICAgc2VsZi5hbGxvd2xpc3QubGVuKCkKICAgIH0KCiAgICAvLy8gRGVjaWRlIHdoZXRoZXIgYGRvbWFpbmAgc2hvdWxkIGJlIGJsb2NrZWQuCiAgICAvLy8KICAgIC8vLyBBIGRvbWFpbiBtYXRjaGVzIGEgcnVsZSB3aGVuIGl0IGVxdWFscyB0aGUgcnVsZSBvciBpcyBhIHN1YmRvbWFpbgogICAgLy8vIG9mIGl0IChlLmcuIGBhZHMuZXhhbXBsZS5jb21gIG1hdGNoZXMgcnVsZSBgZXhhbXBsZS5jb21gKS4KICAgIC8vLyBUaGUgYWxsb3dsaXN0IGlzIGNoZWNrZWQgZmlyc3QgYW5kIHdpbnMuCiAgICBwdWIgZm4gc2hvdWxkX2Jsb2NrKCZzZWxmLCBkb21haW46ICZzdHIpIC0+IGJvb2wgewogICAgICAgIGxldCBTb21lKG5vcm1hbGlzZWQpID0gbm9ybWFsaXNlKGRvbWFpbikgZWxzZSB7CiAgICAgICAgICAgIHJldHVybiBmYWxzZTsKICAgICAgICB9OwogICAgICAgIGlmIHNlbGYubWF0Y2hlcygmc2VsZi5hbGxvd2xpc3QsICZub3JtYWxpc2VkKSB7CiAgICAgICAgICAgIHJldHVybiBmYWxzZTsKICAgICAgICB9CiAgICAgICAgc2VsZi5tYXRjaGVzKCZzZWxmLmJsb2NrbGlzdCwgJm5vcm1hbGlzZWQpCiAgICB9CgogICAgLy8vIFRydWUgd2hlbiBgZG9tYWluYCBlcXVhbHMgYSBydWxlIGluIGBydWxlc2Agb3IgaXMgYSBzdWJkb21haW4gb2Ygb25lLgogICAgZm4gbWF0Y2hlcygmc2VsZiwgcnVsZXM6ICZIYXNoU2V0PFN0cmluZz4sIGRvbWFpbjogJnN0cikgLT4gYm9vbCB7CiAgICAgICAgbGV0IG11dCBjdXJyZW50ID0gZG9tYWluOwogICAgICAgIGxvb3AgewogICAgICAgICAgICBpZiBydWxlcy5jb250YWlucyhjdXJyZW50KSB7CiAgICAgICAgICAgICAgICByZXR1cm4gdHJ1ZTsKICAgICAgICAgICAgfQogICAgICAgICAgICBtYXRjaCBjdXJyZW50LmZpbmQoJy4nKSB7CiAgICAgICAgICAgICAgICBTb21lKGlkeCkgPT4gY3VycmVudCA9ICZjdXJyZW50W2lkeCArIDEuLl0sCiAgICAgICAgICAgICAgICBOb25lID0+IHJldHVybiBmYWxzZSwKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KfQoKI1tjZmcodGVzdCldCm1vZCB0ZXN0cyB7CiAgICB1c2Ugc3VwZXI6Oio7CgogICAgZm4gZW5naW5lX3dpdGgocnVsZXM6ICZbJnN0cl0pIC0+IEZpbHRlckVuZ2luZSB7CiAgICAgICAgbGV0IG11dCBlID0gRmlsdGVyRW5naW5lOjpuZXcoKTsKICAgICAgICBlLmxvYWRfcnVsZXMocnVsZXMuaXRlcigpLm1hcCh8c3wgcy50b19zdHJpbmcoKSkuY29sbGVjdCgpKTsKICAgICAgICBlCiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gZW1wdHlfZW5naW5lX2Jsb2Nrc19ub3RoaW5nKCkgewogICAgICAgIGxldCBlID0gRmlsdGVyRW5naW5lOjpuZXcoKTsKICAgICAgICBhc3NlcnQhKCFlLnNob3VsZF9ibG9jaygiYWRzLmV4YW1wbGUuY29tIikpOwogICAgICAgIGFzc2VydCEoIWUuc2hvdWxkX2Jsb2NrKCJleGFtcGxlLmNvbSIpKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBleGFjdF9kb21haW5faXNfYmxvY2tlZCgpIHsKICAgICAgICBsZXQgZSA9IGVuZ2luZV93aXRoKCZbImFkcy5leGFtcGxlLmNvbSJdKTsKICAgICAgICBhc3NlcnQhKGUuc2hvdWxkX2Jsb2NrKCJhZHMuZXhhbXBsZS5jb20iKSk7CiAgICAgICAgYXNzZXJ0ISghZS5zaG91bGRfYmxvY2soImV4YW1wbGUuY29tIikpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIHN1YmRvbWFpbnNfb2ZfYV9ibG9ja2VkX2RvbWFpbl9hcmVfYmxvY2tlZCgpIHsKICAgICAgICBsZXQgZSA9IGVuZ2luZV93aXRoKCZbImV4YW1wbGUuY29tIl0pOwogICAgICAgIGFzc2VydCEoZS5zaG91bGRfYmxvY2soImV4YW1wbGUuY29tIikpOwogICAgICAgIGFzc2VydCEoZS5zaG91bGRfYmxvY2soImFkcy5leGFtcGxlLmNvbSIpKTsKICAgICAgICBhc3NlcnQhKGUuc2hvdWxkX2Jsb2NrKCJkZWVwLmFkcy5leGFtcGxlLmNvbSIpKTsKICAgICAgICBhc3NlcnQhKCFlLnNob3VsZF9ibG9jaygibm90ZXhhbXBsZS5jb20iKSk7CiAgICAgICAgYXNzZXJ0ISghZS5zaG91bGRfYmxvY2soImV4YW1wbGUub3JnIikpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIG1hdGNoaW5nX2lzX2Nhc2VfaW5zZW5zaXRpdmVfYW5kX2lnbm9yZXNfdHJhaWxpbmdfZG90KCkgewogICAgICAgIGxldCBlID0gZW5naW5lX3dpdGgoJlsiQWRzLkV4YW1wbGUuQ09NIl0pOwogICAgICAgIGFzc2VydCEoZS5zaG91bGRfYmxvY2soIkFEUy5FWEFNUExFLkNPTSIpKTsKICAgICAgICBhc3NlcnQhKGUuc2hvdWxkX2Jsb2NrKCJhZHMuZXhhbXBsZS5jb20uIikpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGFsbG93bGlzdF93aW5zX292ZXJfYmxvY2tsaXN0KCkgewogICAgICAgIGxldCBtdXQgZSA9IGVuZ2luZV93aXRoKCZbImV4YW1wbGUuY29tIl0pOwogICAgICAgIGFzc2VydCEoZS5zaG91bGRfYmxvY2soImFkcy5leGFtcGxlLmNvbSIpKTsKICAgICAgICBlLmFkZF90b19hbGxvd2xpc3QoImFkcy5leGFtcGxlLmNvbSIpOwogICAgICAgIGFzc2VydCEoIWUuc2hvdWxkX2Jsb2NrKCJhZHMuZXhhbXBsZS5jb20iKSk7CiAgICAgICAgLy8gT3RoZXIgc3ViZG9tYWlucyBvZiB0aGUgYmxvY2tlZCBkb21haW4gYXJlIHN0aWxsIGJsb2NrZWQuCiAgICAgICAgYXNzZXJ0IShlLnNob3VsZF9ibG9jaygib3RoZXIuZXhhbXBsZS5jb20iKSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gYWxsb3dsaXN0X3BhcmVudF9jb3ZlcnNfc3ViZG9tYWlucygpIHsKICAgICAgICBsZXQgbXV0IGUgPSBlbmdpbmVfd2l0aCgmWyJleGFtcGxlLmNvbSJdKTsKICAgICAgICBlLmFkZF90b19hbGxvd2xpc3QoImV4YW1wbGUuY29tIik7CiAgICAgICAgYXNzZXJ0ISghZS5zaG91bGRfYmxvY2soImFkcy5leGFtcGxlLmNvbSIpKTsKICAgICAgICBhc3NlcnQhKCFlLnNob3VsZF9ibG9jaygiZXhhbXBsZS5jb20iKSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gY29tbWVudHNfYW5kX2VtcHR5X2xpbmVzX2FyZV9pZ25vcmVkKCkgewogICAgICAgIGxldCBtdXQgZSA9IEZpbHRlckVuZ2luZTo6bmV3KCk7CiAgICAgICAgbGV0IGFkZGVkID0gZS5sb2FkX3J1bGVzX2Zyb21fdGV4dCgiIyBjb21tZW50XG5cbmFkcy5leGFtcGxlLmNvbVxuICBcbiMgYW5vdGhlclxuIik7CiAgICAgICAgYXNzZXJ0X2VxIShhZGRlZCwgMSk7CiAgICAgICAgYXNzZXJ0X2VxIShlLmJsb2NrbGlzdF9sZW4oKSwgMSk7CiAgICAgICAgYXNzZXJ0IShlLnNob3VsZF9ibG9jaygiYWRzLmV4YW1wbGUuY29tIikpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGVtcHR5X29yX2ludmFsaWRfZG9tYWluX2lzX25vdF9ibG9ja2VkKCkgewogICAgICAgIGxldCBlID0gZW5naW5lX3dpdGgoJlsiZXhhbXBsZS5jb20iXSk7CiAgICAgICAgYXNzZXJ0ISghZS5zaG91bGRfYmxvY2soIiIpKTsKICAgICAgICBhc3NlcnQhKCFlLnNob3VsZF9ibG9jaygiICAgIikpOwogICAgICAgIGFzc2VydCEoIWUuc2hvdWxkX2Jsb2NrKCIuIikpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIHJlbW92ZV9mcm9tX2xpc3RzX3dvcmtzKCkgewogICAgICAgIGxldCBtdXQgZSA9IGVuZ2luZV93aXRoKCZbImV4YW1wbGUuY29tIl0pOwogICAgICAgIGFzc2VydCEoZS5yZW1vdmVfZnJvbV9ibG9ja2xpc3QoImV4YW1wbGUuY29tIikpOwogICAgICAgIGFzc2VydCEoIWUuc2hvdWxkX2Jsb2NrKCJleGFtcGxlLmNvbSIpKTsKICAgICAgICBhc3NlcnQhKCFlLnJlbW92ZV9mcm9tX2Jsb2NrbGlzdCgiZXhhbXBsZS5jb20iKSk7CiAgICAgICAgZS5hZGRfdG9fYWxsb3dsaXN0KCJleGFtcGxlLmNvbSIpOwogICAgICAgIGFzc2VydF9lcSEoZS5hbGxvd2xpc3RfbGVuKCksIDEpOwogICAgICAgIGFzc2VydCEoZS5yZW1vdmVfZnJvbV9hbGxvd2xpc3QoImV4YW1wbGUuY29tIikpOwogICAgICAgIGFzc2VydF9lcSEoZS5hbGxvd2xpc3RfbGVuKCksIDApOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGR1cGxpY2F0ZV9ydWxlc19hcmVfY291bnRlZF9vbmNlKCkgewogICAgICAgIGxldCBtdXQgZSA9IEZpbHRlckVuZ2luZTo6bmV3KCk7CiAgICAgICAgbGV0IGFkZGVkID0gZS5sb2FkX3J1bGVzKHZlYyFbCiAgICAgICAgICAgICJleGFtcGxlLmNvbSIudG9fc3RyaW5nKCksCiAgICAgICAgICAgICJleGFtcGxlLmNvbSIudG9fc3RyaW5nKCksCiAgICAgICAgICAgICJFWEFNUExFLkNPTSIudG9fc3RyaW5nKCksCiAgICAgICAgXSk7CiAgICAgICAgYXNzZXJ0X2VxIShhZGRlZCwgMSk7CiAgICAgICAgYXNzZXJ0X2VxIShlLmJsb2NrbGlzdF9sZW4oKSwgMSk7CiAgICB9Cn0K
+//! AdGuardian filter engine core.
+//!
+//! Local-first domain matching: a domain is blocked when it (or a parent
+//! domain of it) appears in the blocklist, unless it is on the allowlist.
+//! The allowlist always wins. Matching is case-insensitive and ignores a
+//! single trailing dot. No network access, no telemetry, no persistence
+//! beyond the in-memory rule sets held by the caller.
+//!
+//! [`dns`] adds the tunnel-facing layer: parse one DNS query and decide
+//! whether to answer it locally (blocked), forward it, or drop it.
+
+pub mod dns;
+pub mod ffi;
+
+use std::collections::HashSet;
+
+/// Normalise a domain for matching: lowercase, strip whitespace and one
+/// trailing dot. Returns `None` for an empty result.
+fn normalise(domain: &str) -> Option<String> {
+    let d = domain.trim().to_ascii_lowercase();
+    let d = d.strip_suffix('.').unwrap_or(&d);
+    if d.is_empty() {
+        None
+    } else {
+        Some(d.to_string())
+    }
+}
+
+/// The filter engine: in-memory blocklist + allowlist.
+#[derive(Debug, Default)]
+pub struct FilterEngine {
+    blocklist: HashSet<String>,
+    allowlist: HashSet<String>,
+}
+
+impl FilterEngine {
+    /// Create an empty engine (nothing blocked).
+    pub fn new() -> Self {
+        Self::default()
+    }
+
+    /// Load blocklist rules. Each rule is a domain (one per line in files);
+    /// lines starting with `#` and empty lines are ignored.
+    /// Returns the number of rules actually added.
+    pub fn load_rules(&mut self, rules: Vec<String>) -> usize {
+        let mut added = 0;
+        for rule in rules {
+            let rule = rule.trim();
+            if rule.is_empty() || rule.starts_with('#') {
+                continue;
+            }
+            if let Some(domain) = normalise(rule) {
+                if self.blocklist.insert(domain) {
+                    added += 1;
+                }
+            }
+        }
+        added
+    }
+
+    /// Load blocklist rules from newline-separated text.
+    pub fn load_rules_from_text(&mut self, text: &str) -> usize {
+        self.load_rules(text.lines().map(str::to_string).collect())
+    }
+
+    /// Add a domain to the allowlist. The allowlist always wins over the
+    /// blocklist, including for subdomains of an allowlisted domain.
+    pub fn add_to_allowlist(&mut self, domain: &str) -> bool {
+        match normalise(domain) {
+            Some(d) => self.allowlist.insert(d),
+            None => false,
+        }
+    }
+
+    /// Remove a domain from the allowlist. Returns true if it was present.
+    pub fn remove_from_allowlist(&mut self, domain: &str) -> bool {
+        match normalise(domain) {
+            Some(d) => self.allowlist.remove(&d),
+            None => false,
+        }
+    }
+
+    /// Remove a domain from the blocklist. Returns true if it was present.
+    pub fn remove_from_blocklist(&mut self, domain: &str) -> bool {
+        match normalise(domain) {
+            Some(d) => self.blocklist.remove(&d),
+            None => false,
+        }
+    }
+
+    /// Number of blocked domains currently loaded.
+    pub fn blocklist_len(&self) -> usize {
+        self.blocklist.len()
+    }
+
+    /// Number of allowlisted domains currently loaded.
+    pub fn allowlist_len(&self) -> usize {
+        self.allowlist.len()
+    }
+
+    /// Decide whether `domain` should be blocked.
+    ///
+    /// A domain matches a rule when it equals the rule or is a subdomain
+    /// of it (e.g. `ads.example.com` matches rule `example.com`).
+    /// The allowlist is checked first and wins.
+    pub fn should_block(&self, domain: &str) -> bool {
+        let Some(normalised) = normalise(domain) else {
+            return false;
+        };
+        if self.matches(&self.allowlist, &normalised) {
+            return false;
+        }
+        self.matches(&self.blocklist, &normalised)
+    }
+
+    /// True when `domain` equals a rule in `rules` or is a subdomain of one.
+    fn matches(&self, rules: &HashSet<String>, domain: &str) -> bool {
+        let mut current = domain;
+        loop {
+            if rules.contains(current) {
+                return true;
+            }
+            match current.find('.') {
+                Some(idx) => current = &current[idx + 1..],
+                None => return false,
+            }
+        }
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn engine_with(rules: &[&str]) -> FilterEngine {
+        let mut e = FilterEngine::new();
+        e.load_rules(rules.iter().map(|s| s.to_string()).collect());
+        e
+    }
+
+    #[test]
+    fn empty_engine_blocks_nothing() {
+        let e = FilterEngine::new();
+        assert!(!e.should_block("ads.example.com"));
+        assert!(!e.should_block("example.com"));
+    }
+
+    #[test]
+    fn exact_domain_is_blocked() {
+        let e = engine_with(&["ads.example.com"]);
+        assert!(e.should_block("ads.example.com"));
+        assert!(!e.should_block("example.com"));
+    }
+
+    #[test]
+    fn subdomains_of_a_blocked_domain_are_blocked() {
+        let e = engine_with(&["example.com"]);
+        assert!(e.should_block("example.com"));
+        assert!(e.should_block("ads.example.com"));
+        assert!(e.should_block("deep.ads.example.com"));
+        assert!(!e.should_block("notexample.com"));
+        assert!(!e.should_block("example.org"));
+    }
+
+    #[test]
+    fn matching_is_case_insensitive_and_ignores_trailing_dot() {
+        let e = engine_with(&["Ads.Example.COM"]);
+        assert!(e.should_block("ADS.EXAMPLE.COM"));
+        assert!(e.should_block("ads.example.com."));
+    }
+
+    #[test]
+    fn allowlist_wins_over_blocklist() {
+        let mut e = engine_with(&["example.com"]);
+        assert!(e.should_block("ads.example.com"));
+        e.add_to_allowlist("ads.example.com");
+        assert!(!e.should_block("ads.example.com"));
+        // Other subdomains of the blocked domain are still blocked.
+        assert!(e.should_block("other.example.com"));
+    }
+
+    #[test]
+    fn allowlist_parent_covers_subdomains() {
+        let mut e = engine_with(&["example.com"]);
+        e.add_to_allowlist("example.com");
+        assert!(!e.should_block("ads.example.com"));
+        assert!(!e.should_block("example.com"));
+    }
+
+    #[test]
+    fn comments_and_empty_lines_are_ignored() {
+        let mut e = FilterEngine::new();
+        let added = e.load_rules_from_text("# comment\n\nads.example.com\n  \n# another\n");
+        assert_eq!(added, 1);
+        assert_eq!(e.blocklist_len(), 1);
+        assert!(e.should_block("ads.example.com"));
+    }
+
+    #[test]
+    fn empty_or_invalid_domain_is_not_blocked() {
+        let e = engine_with(&["example.com"]);
+        assert!(!e.should_block(""));
+        assert!(!e.should_block("   "));
+        assert!(!e.should_block("."));
+    }
+
+    #[test]
+    fn remove_from_lists_works() {
+        let mut e = engine_with(&["example.com"]);
+        assert!(e.remove_from_blocklist("example.com"));
+        assert!(!e.should_block("example.com"));
+        assert!(!e.remove_from_blocklist("example.com"));
+        e.add_to_allowlist("example.com");
+        assert_eq!(e.allowlist_len(), 1);
+        assert!(e.remove_from_allowlist("example.com"));
+        assert_eq!(e.allowlist_len(), 0);
+    }
+
+    #[test]
+    fn duplicate_rules_are_counted_once() {
+        let mut e = FilterEngine::new();
+        let added = e.load_rules(vec![
+            "example.com".to_string(),
+            "example.com".to_string(),
+            "EXAMPLE.COM".to_string(),
+        ]);
+        assert_eq!(added, 1);
+        assert_eq!(e.blocklist_len(), 1);
+    }
+}
