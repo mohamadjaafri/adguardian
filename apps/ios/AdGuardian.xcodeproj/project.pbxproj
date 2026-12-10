@@ -25,8 +25,8 @@
 		0BB6F7FAAE35F63FD00F670B /* PacketTunnelProvider.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = PacketTunnelProvider.swift; path = PacketTunnelProvider.swift; sourceTree = "<group>"; };
 		720D4089C3EB3B832676AF4D /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = Info.plist; sourceTree = "<group>"; };
 		B67DDAF4852B7EA681EF9C9D /* NetworkExtension.entitlements */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.entitlements; name = NetworkExtension.entitlements; path = NetworkExtension.entitlements; sourceTree = "<group>"; };
-		5F6E7D8C9B0A112233445566 /* blocklist.txt */ = {isa = PBXFileReference; lastKnownFileType = text; name = blocklist.txt; path = ../../filters/default/blocklist.txt; sourceTree = "<group>"; };
-		6A7B8C9D0E1F223344556677 /* allowlist.txt */ = {isa = PBXFileReference; lastKnownFileType = text; name = allowlist.txt; path = ../../filters/allowlist/allowlist.txt; sourceTree = "<group>"; };
+		5F6E7D8C9B0A112233445566 /* blocklist.txt */ = {isa = PBXFileReference; lastKnownFileType = text; name = blocklist.txt; path = ../../../filters/default/blocklist.txt; sourceTree = "<group>"; };
+		6A7B8C9D0E1F223344556677 /* allowlist.txt */ = {isa = PBXFileReference; lastKnownFileType = text; name = allowlist.txt; path = ../../../filters/allowlist/allowlist.txt; sourceTree = "<group>"; };
 		D3B7790E653D744866093745 /* AdGuardian.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AdGuardian.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		57C0E4BA393EF2E92547ADC0 /* AdGuardianNetworkExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = AdGuardianNetworkExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		A1B2C3D4E5F60718293A4B5C /* AdGuardianCore.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = AdGuardianCore.xcframework; path = ../../AdGuardianCore.xcframework; sourceTree = "<group>"; };
