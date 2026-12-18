@@ -21,20 +21,3 @@ jobs:
         run: cargo clippy --manifest-path core/engine/Cargo.toml -- -D warnings
       - name: Tests
         run: cargo test --manifest-path core/engine/Cargo.toml
-
-  # iOS build: the real (unsigned) build lives in
-  # .github/workflows/build-ipa.yml, which produces the .ipa for
-  # free sideloading (docs/sideloading.md). This job only checks
-  # the project is present for now.
-  ios:
-    name: iOS build
-    runs-on: macos-latest
-    steps:
-      - uses: actions/checkout@v4
-      - name: Check for Xcode project
-        run: |
-          if ls apps/ios/*.xcodeproj >/dev/null 2>&1; then
-            echo "Xcode project found — build step to be added."
-          else
-            echo "No Xcode project yet — skipping iOS build."
-          fi
