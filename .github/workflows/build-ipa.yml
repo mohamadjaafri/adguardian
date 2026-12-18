@@ -1,42 +1,19 @@
 name: Build unsigned .ipa (sideloading)
 
-# Builds AdGuardian for a real iPhone WITHOUT any signing, so the
-# resulting .ipa can be sideloaded for free with AltStore
-# (docs/sideloading.md). No Apple Developer account is used here,
-# no certificate, no provisioning profile.
-#
-# How it works:
-#   1. Build the Rust core for aarch64-apple-ios and pack it into
-#      AdGuardianCore.xcframework (scripts/build-ios-core.sh).
-#      The Xcode project links that xcframework into the
-#      AdGuardianNetworkExtension target (see project.pbxproj).
-#   2. xcodebuild builds the app for a generic iOS device with
-#      CODE_SIGNING_ALLOWED=NO — no archive/export step, because
-#      -exportArchive needs signing.
-#   3. The built AdGuardian.app is packed by hand into
-#      Payload/AdGuardian.app and zipped as AdGuardian.ipa.
-#      AltStore re-signs the unsigned .ipa with the user's own
-#      (free) Apple ID when installing it.
-#
-# Honest limits (read before trusting the artifact):
-#   - This workflow has NEVER run successfully yet. The iOS code
-#     has never been built anywhere. The first run may fail, e.g.
-#     because the hand-written project file is wrong, the
-#     xcframework link is wrong, or the entitlements cannot be
-#     built unsigned.
-#   - A Network Extension with the packet-tunnel entitlement may
-#     NOT be signable with a free Apple ID at all. If AltStore
-#     refuses to sign/install the extension, that is an Apple
-#     restriction, not a bug in this workflow — see
-#     docs/sideloading.md ("Wenn es nicht klappt").
-#   - The .ipa is unsigned. Never install an unsigned .ipa from
-#     an untrusted source; this artifact is built from this repo.
-#   - GitHub Actions macOS runners are free for public repos
-#     (2,000 minutes/month on the free plan, macOS counts 10x).
-#     The artifact is kept for 90 days.
+# Builds an unsigned iOS app bundle for inspection and possible
+# sideloading. AltStore must re-sign it; Network Extension entitlements
+# may still require Apple-authorized provisioning.
 
 on:
   push:
+    branches: [main]
+    paths:
+      - "apps/ios/**"
+      - "core/**"
+      - "filters/**"
+      - "scripts/build-ios-core.sh"
+      - ".github/workflows/build-ipa.yml"
+  pull_request:
     branches: [main]
     paths:
       - "apps/ios/**"
@@ -50,6 +27,7 @@ jobs:
   build-ipa:
     name: Build unsigned .ipa
     runs-on: macos-latest
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
 
@@ -69,6 +47,7 @@ jobs:
           xcodebuild \
             -project apps/ios/AdGuardian.xcodeproj \
             -scheme AdGuardian \
+            -destination 'generic/platform=iOS' \
             -sdk iphoneos \
             -configuration Release \
             -derivedDataPath build \
@@ -81,7 +60,6 @@ jobs:
         run: |
           APP="build/Build/Products/Release-iphoneos/AdGuardian.app"
           test -d "$APP" || { echo "ERROR: $APP not found"; ls -R build/Build/Products/ || true; exit 1; }
-          ls -R "$APP"
           test -d "$APP/PlugIns/AdGuardianNetworkExtension.appex" \
             || { echo "ERROR: Network Extension (.appex) missing inside the app"; exit 1; }
           mkdir -p Payload
